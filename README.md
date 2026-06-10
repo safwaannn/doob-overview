@@ -1,4 +1,4 @@
-# CLAUDE.md — doob web app
+# doob web 
 
 Guidance for working in this repo. doob is a sports super-app demo: book grounds, follow tournaments, a social feed (DoobGram), and a store (e-commerce). This is a **learning demo** — the goal is to practice a full modern React stack, including Module Federation, not to ship fast.
 
